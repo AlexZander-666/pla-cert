@@ -50,7 +50,7 @@ logic (the small rational-parsing helpers are necessarily similar).
 | exhaustive enumeration vs DP vs checker, 300 instances (n ≤ 8) | 0 mismatch; division-free independent geometry agrees with solver matrix | `runs/brute_force.json` |
 | corrupted certificates / instances | 21 math cases + 8 raw CLI regression cases (7 reject, 1 accept), 10 harness self-tests (9 fault + 1 control) | `runs/negative_tests.json` |
 | test cases solved and accepted | 9/9 (incl. `large_1000_sawtooth`, k = 19, 49,509 feasible segments) | `runs/certs/`, `runs/check_*.json` |
-| `#print axioms` (19 declarations) | only `propext`, `Classical.choice`, `Quot.sound`; uniqueness/completeness checked | `runs/axioms.txt` |
+| `#print axioms` (32 declarations) | only `propext`, `Classical.choice`, `Quot.sound`; uniqueness/completeness checked | `runs/axioms.txt` |
 
 ## Benchmark (`runs/benchmark.json`)
 

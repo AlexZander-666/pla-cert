@@ -7,7 +7,7 @@ authors:
     given-names: "Bowen"
     affiliation: "East China University of Science and Technology"
     email: "blackwhitez246@gmail.com"
-version: "1.0.0"
+version: "1.1.0"
 date-released: "2026-12-22"
 license: "Apache-2.0"
 repository-code: "https://github.com/AlexZander-666/pla-cert"

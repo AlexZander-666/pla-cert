@@ -53,14 +53,21 @@ Worst-case check: n = 4000 all-feasible: solve 2.5501 s, check 4.2841 s
 (wall, shared host; from the frozen `runs/benchmark.json`, verified by
 `scripts/check_reports.py`).
 6. `scripts/check_axioms.sh`:
-   - `lake build` — Build completed successfully (8713 jobs).
+   - `lake build` — Build completed successfully (8717 jobs).
    - forbidden constructs grep — no match (grep exit 1 handled explicitly).
-   - `#print axioms` — 19 declarations; every line lists only `propext`,
+   - `#print axioms` — 32 declarations; every line lists only `propext`,
      `Classical.choice`, `Quot.sound`; the script asserts the declaration set is
      unique and complete relative to `scripts/Axioms.lean` (`runs/axioms.txt`).
    - axiom whitelist completeness — OK.
-7. Clean build from a fresh copy of the release tree (fresh dependency clone +
-   `lake exe cache get`, then `lake build`) — exit 0, 8713 jobs; see
+7. v1.1.0 Lean additions: `Check.lean` (computable `checkCert`,
+   `checkCert_sound`, `checkCert_complete`, `isOpt_iff_checkCert`),
+   `Solver.lean` (computable `dp`, `dp_le_of_feas`, `dp_pred_exists`,
+   `dp_le_chain`, `exists_chain_dp`, `dp_eq_dist`, `dp_isOpt`, `certOfChain`,
+   `dpCert_spec`), `CheckExamples.lean` (#eval true/false) and
+   `SolverExamples.lean` (#eval 1/2). All are built and included in the
+   32-declaration axiom check.
+8. Clean build from a fresh copy of the release tree (fresh dependency clone +
+   `lake exe cache get`, then `lake build`) — exit 0, 8717 jobs; see
    `reports/CLEAN_BUILD_20261222.md` and the logs archived in
    `runs/clean_build/`.
 

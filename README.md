@@ -28,13 +28,34 @@ A **certificate** is `(vertices, labels)` where `vertices` is a feasible
 | `feas_iff_sup'_inf'` | same, phrased as running maximum of lower bounds / minimum of upper bounds |
 | `ex_isOpt` | worked example: 4 samples, `ε = 0`, minimum is `2` |
 | `gr_greedy_fails` | greedy "take the farthest feasible next vertex" is not optimal: 5 samples, `ε = 1`, optimum `2`, farthest first step `0 → 2`, yet no optimal 2-segment approximation starts at `2` |
+| `checkCert_sound` | computable checker (`PlaCert/Check.lean`): `checkCert I C = true` ⇒ `IsOpt` for the induced instance |
+| `checkCert_complete` | under well-formedness, every optimal `k` has a certificate accepted by `checkCert` |
+| `isOpt_iff_checkCert` | `IsOpt … k ↔ ∃ C, checkCert I C = true ∧ C.k = k` |
+| `dp_isOpt` | computable DP (`PlaCert/Solver.lean`): `dp I hx hε` at `n−1` is optimal |
+| `dp_eq_dist` | the computable DP equals the `Nat.find` distance of `Complete.lean` |
+| `exists_chain_dp` | every sample has a feasible chain of length `dp` |
+| `dpCert_spec` | the certificate built from the DP is accepted by `checkCert` and has objective `dp … (n−1)` |
 
 Toolchain pinned to `leanprover/lean4:v4.33.1` (`lean/lean-toolchain`); mathlib
 rev `0df444a360eaa60ab8c11dca51a86af692955474` (`lean/lake-manifest.json`).
 No `sorry`, `admit`, custom `axiom`, `native_decide`, `unsafe`,
 `implemented_by`. `#print axioms` lists only `propext`, `Classical.choice`,
-`Quot.sound` (`runs/axioms.txt`, 19 declarations; the completeness check
+`Quot.sound` (`runs/axioms.txt`, 32 declarations; the completeness check
 asserts the declaration set matches `scripts/Axioms.lean`).
+
+A computable checker is provided on the Lean side: `lean/PlaCert/Check.lean`
+defines `Instance n` (samples on `Fin n`), `FeasFin`, `Cert`, `CertOk` and
+`checkCert : Bool`; `checkCert_sound` and `checkCert_complete` show that
+acceptance is equivalent to optimality, and `CheckExamples.lean` evaluates the
+checker on the four-point example (`true`) and on a one-segment bad certificate
+(`false`). `lean/PlaCert/Solver.lean` adds a computable DP distance `dp`
+(bottom-up minimum over feasible predecessors, well-founded on the index) and
+proves `dp_isOpt` (the value at `n−1` is optimal) and `dp_eq_dist` (it equals
+the `Nat.find` distance); `SolverExamples.lean` evaluates it on the four-point
+example (`1`, `2`). `dpCert` packages a DP-length chain (witness extracted by
+`Classical.choice`) into a `Cert`; `dpCert_spec` proves the result is accepted
+by `checkCert` with `k = dp … (n−1)` — the verified solver end to end. This is
+v1.1.0 work (v1.0.0 remains the previous release at tag `v1.0.0`).
 
 ## Executable tooling (`scripts/`)
 
@@ -91,7 +112,7 @@ and run the reproduction on a copy if you want to keep them.
 Expected: 9/9 test cases ACCEPT (including `large_1000_sawtooth`, `k = 19`,
 49,509 feasible segments), 2000/2000 cross-check agree, 300/300 brute-force
 agree, 21 math negative cases + 8 CLI regression cases + 10 harness self-tests PASS, benchmark up to `n = 4000` passes (sawtooth
-closed form checked), `lake build` 8713 jobs succeeds, axiom whitelist OK.
+closed form checked), `lake build` 8717 jobs succeeds, axiom whitelist OK.
 
 Requirements: Python 3.12 (stdlib only), Lean via `elan` (toolchain fetched per
 `lean/lean-toolchain`), network access for the first dependency fetch. The
@@ -100,7 +121,7 @@ clean-build test and its logs are in `reports/CLEAN_BUILD_20261222.md`.
 ## Layout
 
 ```
-lean/            Lake project (PlaCert.lean, PlaCert/{Basic,Slope,Cert,Complete,Examples,ExamplesGreedy}.lean)
+lean/            Lake project (PlaCert.lean, PlaCert/{Basic,Slope,Cert,Complete,Check,CheckExamples,Solver,SolverExamples,Examples,ExamplesGreedy}.lean)
 scripts/         solver, checker, crosscheck, brute-force, benchmark, negative tests, axiom check
 tests/cases/     9 hand-written instances (single point, 2-point, collinear, zigzag, tolerances,
                  rationals, large 1000-point sawtooth)

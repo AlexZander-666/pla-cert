@@ -10,7 +10,7 @@ dependency revisions in a fresh project directory (no project-local `.lake`).
 - mathlib and the eight inherited dependencies: revisions pinned in
   `lean/lake-manifest.json` (mathlib
   `0df444a360eaa60ab8c11dca51a86af692955474`).
-- The project work directory `/tmp/pla_clean_build_r2` was removed and
+- The project work directory `/tmp/pla_clean_v110` was removed and
   re-created (`rm -rf` then `mkdir -p`) immediately before copying
   `PLA-CERT-RELEASE-20261222/lean` into it; there was no project-local `.lake`.
 - The host already had the global Mathlib file cache populated. Network was
@@ -19,19 +19,19 @@ dependency revisions in a fresh project directory (no project-local `.lake`).
 ## Steps and observed results
 
 ```bash
-rm -rf /tmp/pla_clean_build_r2 && mkdir -p /tmp/pla_clean_build_r2
-cp -r PLA-CERT-RELEASE-20261222/lean /tmp/pla_clean_build_r2/lean
-cd /tmp/pla_clean_build_r2/lean
+rm -rf /tmp/pla_clean_v110 && mkdir -p /tmp/pla_clean_v110
+cp -r PLA-CERT-RELEASE-20261222-v1.1.0/lean /tmp/pla_clean_v110/lean
+cd /tmp/pla_clean_v110/lean
 
 lake exe cache get
 # clones the nine pinned dependencies, then reports:
 #   Decompressing 8689 already-cached file(s) (1 already decompressed)
 #   No files to download
 #   Decompressed 8689 already-cached file(s)
-#   Completed successfully in 34700 ms!   CACHE_EXIT=0 (27/27 cache-tool jobs)
+#   Completed successfully in 27412 ms!   CACHE_EXIT=0 (27/27 cache-tool jobs)
 
 lake build
-# -> Build completed successfully (8713 jobs).   BUILD_EXIT=0
+# -> Build completed successfully (8717 jobs).   BUILD_EXIT=0
 ```
 
 ## Scope of this evidence

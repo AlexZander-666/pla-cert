@@ -19,3 +19,16 @@ import PlaCert
 #print axioms PlaCert.abs_interp_sub_le_iff
 #print axioms PlaCert.feas_iff_slope_bounds
 #print axioms PlaCert.feas_iff_sup'_inf'
+#print axioms PlaCert.checkCert_sound
+#print axioms PlaCert.checkCert_complete
+#print axioms PlaCert.isOpt_iff_checkCert
+#print axioms PlaCert.dp_zero
+#print axioms PlaCert.dp_le_of_feas
+#print axioms PlaCert.dp_pred_exists
+#print axioms PlaCert.dp_le_chain
+#print axioms PlaCert.exists_chain_dp
+#print axioms PlaCert.dp_eq_dist
+#print axioms PlaCert.dp_isOpt
+#print axioms PlaCert.chain_v_lt
+#print axioms PlaCert.certOfChain_ok
+#print axioms PlaCert.dpCert_spec

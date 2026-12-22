@@ -1,9 +1,17 @@
-✔ [8706/8713] Built PlaCert.Basic (40s)
-✔ [8707/8713] Built PlaCert.Cert (10s)
-✔ [8708/8713] Built PlaCert.Slope (11s)
-✔ [8709/8713] Built PlaCert.Complete (7.2s)
-✔ [8710/8713] Built PlaCert.Examples (12s)
-✔ [8711/8713] Built PlaCert.ExamplesGreedy (12s)
-✔ [8712/8713] Built PlaCert (7.5s)
-Build completed successfully (8713 jobs).
+✔ [8706/8717] Built PlaCert.Basic (32s)
+✔ [8707/8717] Built PlaCert.Cert (4.2s)
+✔ [8708/8717] Built PlaCert.Slope (4.2s)
+✔ [8709/8717] Built PlaCert.Complete (3.5s)
+✔ [8710/8717] Built PlaCert.ExamplesGreedy (6.1s)
+✔ [8711/8717] Built PlaCert.Check (6.3s)
+✔ [8712/8717] Built PlaCert.Examples (6.6s)
+ℹ [8713/8717] Built PlaCert.CheckExamples (5.1s)
+info: PlaCert/CheckExamples.lean:30:0: true
+info: PlaCert/CheckExamples.lean:31:0: false
+✔ [8714/8717] Built PlaCert.Solver (5.6s)
+ℹ [8715/8717] Built PlaCert.SolverExamples (4.6s)
+info: PlaCert/SolverExamples.lean:17:0: 1
+info: PlaCert/SolverExamples.lean:18:0: 2
+✔ [8716/8717] Built PlaCert (3.8s)
+Build completed successfully (8717 jobs).
 BUILD_EXIT=0

@@ -2,5 +2,9 @@ import PlaCert.Basic
 import PlaCert.Slope
 import PlaCert.Cert
 import PlaCert.Complete
+import PlaCert.Check
+import PlaCert.CheckExamples
+import PlaCert.Solver
+import PlaCert.SolverExamples
 import PlaCert.Examples
 import PlaCert.ExamplesGreedy
