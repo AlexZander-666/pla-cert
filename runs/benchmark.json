@@ -1,0 +1,128 @@
+{
+  "machine": {
+    "logical_cpus": 20,
+    "machine": "aarch64",
+    "platform": "Linux-6.17.0-1008-nvidia-aarch64-with-glibc2.39",
+    "python": "3.12.3"
+  },
+  "passed": true,
+  "rows": [
+    {
+      "checker_ok": true,
+      "checker_seconds": 0.0226,
+      "expected_objective": null,
+      "feasible_segments": 31125,
+      "formula_ok": true,
+      "n": 250,
+      "name": "all_feasible_n250",
+      "objective": 1,
+      "solver_seconds": 0.0156
+    },
+    {
+      "checker_ok": true,
+      "checker_seconds": 0.0071,
+      "expected_objective": 5,
+      "feasible_segments": 11127,
+      "formula_ok": true,
+      "n": 250,
+      "name": "sawtooth100_n250",
+      "objective": 5,
+      "solver_seconds": 0.004
+    },
+    {
+      "checker_ok": true,
+      "checker_seconds": 0.1413,
+      "expected_objective": null,
+      "feasible_segments": 124750,
+      "formula_ok": true,
+      "n": 500,
+      "name": "all_feasible_n500",
+      "objective": 1,
+      "solver_seconds": 0.0608
+    },
+    {
+      "checker_ok": true,
+      "checker_seconds": 0.0142,
+      "expected_objective": 9,
+      "feasible_segments": 24754,
+      "formula_ok": true,
+      "n": 500,
+      "name": "sawtooth100_n500",
+      "objective": 9,
+      "solver_seconds": 0.0099
+    },
+    {
+      "checker_ok": true,
+      "checker_seconds": 0.2228,
+      "expected_objective": null,
+      "feasible_segments": 499500,
+      "formula_ok": true,
+      "n": 1000,
+      "name": "all_feasible_n1000",
+      "objective": 1,
+      "solver_seconds": 0.1834
+    },
+    {
+      "checker_ok": true,
+      "checker_seconds": 0.017,
+      "expected_objective": 19,
+      "feasible_segments": 49509,
+      "formula_ok": true,
+      "n": 1000,
+      "name": "sawtooth100_n1000",
+      "objective": 19,
+      "solver_seconds": 0.011
+    },
+    {
+      "checker_ok": true,
+      "checker_seconds": 0.8057,
+      "expected_objective": null,
+      "feasible_segments": 1999000,
+      "formula_ok": true,
+      "n": 2000,
+      "name": "all_feasible_n2000",
+      "objective": 1,
+      "solver_seconds": 0.6424
+    },
+    {
+      "checker_ok": true,
+      "checker_seconds": 0.0348,
+      "expected_objective": 39,
+      "feasible_segments": 99019,
+      "formula_ok": true,
+      "n": 2000,
+      "name": "sawtooth100_n2000",
+      "objective": 39,
+      "solver_seconds": 0.0198
+    },
+    {
+      "checker_ok": true,
+      "checker_seconds": 4.2841,
+      "expected_objective": null,
+      "feasible_segments": 7998000,
+      "formula_ok": true,
+      "n": 4000,
+      "name": "all_feasible_n4000",
+      "objective": 1,
+      "solver_seconds": 2.5501
+    },
+    {
+      "checker_ok": true,
+      "checker_seconds": 0.1247,
+      "expected_objective": 79,
+      "feasible_segments": 198039,
+      "formula_ok": true,
+      "n": 4000,
+      "name": "sawtooth100_n4000",
+      "objective": 79,
+      "solver_seconds": 0.1494
+    }
+  ],
+  "sizes": [
+    250,
+    500,
+    1000,
+    2000,
+    4000
+  ]
+}

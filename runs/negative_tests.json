@@ -1,0 +1,373 @@
+{
+  "cli_results": [
+    {
+      "exit": 1,
+      "expected_exit": 1,
+      "expected_stage": "input_parse",
+      "name": "cli_duplicate_instance_key",
+      "ok": true,
+      "report_ok": false,
+      "stage": "input_parse",
+      "stderr": "REJECT: input parse error: duplicate JSON object key 'eps'\n",
+      "stdout": "{\n  \"checks\": {\n    \"format\": false,\n    \"instance\": false,\n    \"labels\": false,\n    \"n_match\": false,\n    \"objective\": false,\n    \"path_feasible\": false,\n    \"path_shape\": false,\n    \"potential\": false\n  },\n  \"errors\": [\n    \"input: duplicate JSON object key 'eps'\"\n  ],\n  \"feasible_edges_checked\": 0,\n  \"method\": \"interval\",\n  \"n\": null,\n  \"objective\": null,\n  \"ok\": false,\n  \"path_segments_checked\": 0,\n  \"potential_violations\": 0,\n  \"stage\": \"input_parse\"\n}\n"
+    },
+    {
+      "exit": 1,
+      "expected_exit": 1,
+      "expected_stage": "input_parse",
+      "name": "cli_duplicate_certificate_key",
+      "ok": true,
+      "report_ok": false,
+      "stage": "input_parse",
+      "stderr": "REJECT: input parse error: duplicate JSON object key 'objective'\n",
+      "stdout": "{\n  \"checks\": {\n    \"format\": false,\n    \"instance\": false,\n    \"labels\": false,\n    \"n_match\": false,\n    \"objective\": false,\n    \"path_feasible\": false,\n    \"path_shape\": false,\n    \"potential\": false\n  },\n  \"errors\": [\n    \"input: duplicate JSON object key 'objective'\"\n  ],\n  \"feasible_edges_checked\": 0,\n  \"method\": \"interval\",\n  \"n\": null,\n  \"objective\": null,\n  \"ok\": false,\n  \"path_segments_checked\": 0,\n  \"potential_violations\": 0,\n  \"stage\": \"input_parse\"\n}\n"
+    },
+    {
+      "exit": 1,
+      "expected_exit": 1,
+      "expected_stage": "input_parse",
+      "name": "cli_malformed_json",
+      "ok": true,
+      "report_ok": false,
+      "stage": "input_parse",
+      "stderr": "REJECT: input parse error: Expecting property name enclosed in double quotes: line 1 column 2 (char 1)\n",
+      "stdout": "hecks\": {\n    \"format\": false,\n    \"instance\": false,\n    \"labels\": false,\n    \"n_match\": false,\n    \"objective\": false,\n    \"path_feasible\": false,\n    \"path_shape\": false,\n    \"potential\": false\n  },\n  \"errors\": [\n    \"input: Expecting property name enclosed in double quotes: line 1 column 2 (char 1)\"\n  ],\n  \"feasible_edges_checked\": 0,\n  \"method\": \"interval\",\n  \"n\": null,\n  \"objective\": null,\n  \"ok\": false,\n  \"path_segments_checked\": 0,\n  \"potential_violations\": 0,\n  \"stage\": \"input_parse\"\n}\n"
+    },
+    {
+      "exit": 1,
+      "expected_exit": 1,
+      "expected_stage": "input_parse",
+      "name": "cli_nan_constant",
+      "ok": true,
+      "report_ok": false,
+      "stage": "input_parse",
+      "stderr": "REJECT: input parse error: non-standard JSON constant 'NaN': only exact integers or rational strings are accepted\n",
+      "stdout": "   \"format\": false,\n    \"instance\": false,\n    \"labels\": false,\n    \"n_match\": false,\n    \"objective\": false,\n    \"path_feasible\": false,\n    \"path_shape\": false,\n    \"potential\": false\n  },\n  \"errors\": [\n    \"input: non-standard JSON constant 'NaN': only exact integers or rational strings are accepted\"\n  ],\n  \"feasible_edges_checked\": 0,\n  \"method\": \"interval\",\n  \"n\": null,\n  \"objective\": null,\n  \"ok\": false,\n  \"path_segments_checked\": 0,\n  \"potential_violations\": 0,\n  \"stage\": \"input_parse\"\n}\n"
+    },
+    {
+      "exit": 1,
+      "expected_exit": 1,
+      "expected_stage": "input_parse",
+      "name": "cli_invalid_utf8",
+      "ok": true,
+      "report_ok": false,
+      "stage": "input_parse",
+      "stderr": "REJECT: input parse error: 'utf-8' codec can't decode byte 0xff in position 0: invalid start byte\n",
+      "stdout": "\n  \"checks\": {\n    \"format\": false,\n    \"instance\": false,\n    \"labels\": false,\n    \"n_match\": false,\n    \"objective\": false,\n    \"path_feasible\": false,\n    \"path_shape\": false,\n    \"potential\": false\n  },\n  \"errors\": [\n    \"input: 'utf-8' codec can't decode byte 0xff in position 0: invalid start byte\"\n  ],\n  \"feasible_edges_checked\": 0,\n  \"method\": \"interval\",\n  \"n\": null,\n  \"objective\": null,\n  \"ok\": false,\n  \"path_segments_checked\": 0,\n  \"potential_violations\": 0,\n  \"stage\": \"input_parse\"\n}\n"
+    },
+    {
+      "exit": 0,
+      "expected_exit": 0,
+      "expected_stage": "validation",
+      "name": "cli_long_integer_accepted",
+      "ok": true,
+      "report_ok": true,
+      "stage": "validation",
+      "stderr": "ACCEPT: k=0 (path segments checked: 0, feasible edges checked: 0, method: interval)\n",
+      "stdout": "{\n  \"checks\": {\n    \"format\": true,\n    \"instance\": true,\n    \"labels\": true,\n    \"n_match\": true,\n    \"objective\": true,\n    \"path_feasible\": true,\n    \"path_shape\": true,\n    \"potential\": true\n  },\n  \"errors\": [],\n  \"feasible_edges_checked\": 0,\n  \"method\": \"interval\",\n  \"n\": 1,\n  \"objective\": 0,\n  \"ok\": true,\n  \"path_segments_checked\": 0,\n  \"potential_violations\": 0,\n  \"stage\": \"validation\"\n}\n"
+    },
+    {
+      "exit": 1,
+      "expected_exit": 1,
+      "expected_stage": null,
+      "name": "cli_solver_duplicate_key",
+      "ok": true,
+      "report_ok": null,
+      "stage": null,
+      "stderr": "pla_solver: input error: duplicate JSON object key 'eps'\n",
+      "stdout": ""
+    },
+    {
+      "exit": 1,
+      "expected_exit": 1,
+      "expected_stage": "input_parse",
+      "name": "cli_float_extra_field",
+      "ok": true,
+      "report_ok": false,
+      "stage": "input_parse",
+      "stderr": "REJECT: input parse error: JSON floating-point number '1.4' is not an exact rational\n",
+      "stdout": "{\n  \"checks\": {\n    \"format\": false,\n    \"instance\": false,\n    \"labels\": false,\n    \"n_match\": false,\n    \"objective\": false,\n    \"path_feasible\": false,\n    \"path_shape\": false,\n    \"potential\": false\n  },\n  \"errors\": [\n    \"input: JSON floating-point number '1.4' is not an exact rational\"\n  ],\n  \"feasible_edges_checked\": 0,\n  \"method\": \"interval\",\n  \"n\": null,\n  \"objective\": null,\n  \"ok\": false,\n  \"path_segments_checked\": 0,\n  \"potential_violations\": 0,\n  \"stage\": \"input_parse\"\n}\n"
+    }
+  ],
+  "harness_selftest": [
+    {
+      "actual": true,
+      "expected": true,
+      "name": "good",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "empty_stdout",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "invalid_json",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "json_array",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "missing_stage",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "wrong_stage",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "ok_mismatch",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "duplicate_key",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "nan_constant",
+      "passed": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "message_only_in_stdout",
+      "passed": true
+    }
+  ],
+  "passed": true,
+  "results": [
+    {
+      "caught": true,
+      "errors": [
+        "certificate: format must be 'pla-cert-v1', got 'pla-cert-v0'"
+      ],
+      "expected": "format must be",
+      "instance": "example_4pt.json",
+      "name": "bad_format",
+      "ok": false
+    },
+    {
+      "caught": true,
+      "errors": [
+        "certificate: n must be 4, got 5"
+      ],
+      "expected": "n must be",
+      "instance": "example_4pt.json",
+      "name": "wrong_n",
+      "ok": false
+    },
+    {
+      "caught": true,
+      "errors": [
+        "certificate: labels[0] = 1 must equal 0"
+      ],
+      "expected": "labels[0]",
+      "instance": "example_4pt.json",
+      "name": "labels_first_nonzero",
+      "ok": false
+    },
+    {
+      "caught": true,
+      "errors": [
+        "certificate: labels[n-1] = 3 must equal objective = 2",
+        "potential: 1 feasible segment(s) violate d[j] <= d[i] + 1, first: (2, 3, 1, 3)"
+      ],
+      "expected": "labels[n-1]",
+      "instance": "example_4pt.json",
+      "name": "labels_last_mismatch",
+      "ok": false
+    },
+    {
+      "caught": true,
+      "errors": [
+        "certificate: objective must be a non-negative integer, got True"
+      ],
+      "expected": "objective must be",
+      "instance": "example_4pt.json",
+      "name": "objective_bool",
+      "ok": false
+    },
+    {
+      "caught": true,
+      "errors": [
+        "certificate: objective must be a non-negative integer, got -1",
+        "certificate: labels[n-1] = 2 must equal objective = -1",
+        "certificate: len(vertices) = 3 must equal objective+1 = 0"
+      ],
+      "expected": "objective must be",
+      "instance": "example_4pt.json",
+      "name": "objective_negative",
+      "ok": false
+    },
+    {
+      "caught": true,
+      "errors": [
+        "certificate: labels must be a list of 4 integers"
+      ],
+      "expected": "labels must be a list",
+      "instance": "example_4pt.json",
+      "name": "label_noninteger",
+      "ok": false
+    },
+    {
+      "caught": true,
+      "errors": [
+        "certificate: labels must be a list of 4 integers"
+      ],
+      "expected": "labels must be a list",
+      "instance": "example_4pt.json",
+      "name": "label_count_wrong",
+      "ok": false
+    },
+    {
+      "caught": true,
+      "errors": [
+        "certificate: vertices[0] = 1 must equal 0"
+      ],
+      "expected": "vertices[0]",
+      "instance": "example_4pt.json",
+      "name": "vertices_not_start",
+      "ok": false
+    },
+    {
+      "caught": true,
+      "errors": [
+        "certificate: vertices[-1] = 2 must equal n-1 = 3",
+        "certificate: vertices are not strictly increasing"
+      ],
+      "expected": "vertices[-1]",
+      "instance": "example_4pt.json",
+      "name": "vertices_not_end",
+      "ok": false
+    },
+    {
+      "caught": true,
+      "errors": [
+        "certificate: vertices are not strictly increasing"
+      ],
+      "expected": "strictly increasing",
+      "instance": "example_4pt.json",
+      "name": "vertices_not_strict",
+      "ok": false
+    },
+    {
+      "caught": true,
+      "errors": [
+        "certificate: len(vertices) = 2 must equal objective+1 = 3",
+        "certificate: vertices[-1] = 2 must equal n-1 = 3"
+      ],
+      "expected": "len(vertices)",
+      "instance": "example_4pt.json",
+      "name": "vertices_wrong_length",
+      "ok": false
+    },
+    {
+      "caught": true,
+      "errors": [
+        "certificate: vertices contains an index outside 0..n-1",
+        "certificate: vertices are not strictly increasing"
+      ],
+      "expected": "outside",
+      "instance": "example_4pt.json",
+      "name": "vertices_out_of_range",
+      "ok": false
+    },
+    {
+      "caught": true,
+      "errors": [
+        "path: segment(s) not feasible: [(1, 3)]"
+      ],
+      "expected": "not feasible",
+      "instance": "example_4pt.json",
+      "name": "path_infeasible",
+      "ok": false
+    },
+    {
+      "caught": true,
+      "errors": [
+        "potential: 1 feasible segment(s) violate d[j] <= d[i] + 1, first: (0, 1, 0, 2)"
+      ],
+      "expected": "violate d[j] <= d[i] + 1",
+      "instance": "collinear_5pt.json",
+      "name": "potential_violation",
+      "ok": false
+    },
+    {
+      "caught": true,
+      "errors": [
+        "certificate: vertices must be a list of integers"
+      ],
+      "expected": "vertices must be a list",
+      "instance": "example_4pt.json",
+      "name": "missing_vertices_key",
+      "ok": false
+    },
+    {
+      "caught": true,
+      "errors": [
+        "instance: x not strictly increasing at index 0"
+      ],
+      "expected": "strictly increasing",
+      "instance": "example_4pt.json",
+      "name": "bad_instance_x_order",
+      "ok": false
+    },
+    {
+      "caught": true,
+      "errors": [
+        "instance: eps must be >= 0"
+      ],
+      "expected": "eps must be >= 0",
+      "instance": "example_4pt.json",
+      "name": "bad_instance_eps",
+      "ok": false
+    },
+    {
+      "caught": true,
+      "errors": [
+        "instance: y[0]: expected integer or rational string, got float"
+      ],
+      "expected": "expected integer or rational string",
+      "instance": "example_4pt.json",
+      "name": "bad_instance_float",
+      "ok": false
+    },
+    {
+      "caught": true,
+      "errors": [
+        "potential: 50 feasible segment(s) violate d[j] <= d[i] + 1, first: (100, 150, 2, 5)"
+      ],
+      "expected": "violate d[j] <= d[i] + 1",
+      "instance": "large_1000_sawtooth.json",
+      "name": "large_potential_violation",
+      "ok": false
+    },
+    {
+      "caught": true,
+      "errors": [
+        "path: segment(s) not feasible: [(98, 100)]"
+      ],
+      "expected": "not feasible",
+      "instance": "large_1000_sawtooth.json",
+      "name": "large_path_infeasible",
+      "ok": false
+    }
+  ]
+}

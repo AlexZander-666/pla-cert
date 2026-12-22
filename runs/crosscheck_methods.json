@@ -1,0 +1,131 @@
+{
+  "agreed": 2000,
+  "edge_cases": [
+    {
+      "edges_agree": true,
+      "expected_objective": 0,
+      "instance": {
+        "eps": 0,
+        "n": 1,
+        "x": [
+          0
+        ],
+        "y": [
+          7
+        ]
+      },
+      "labels": [
+        0
+      ],
+      "objective": 0,
+      "ok": true,
+      "vertices": [
+        0
+      ]
+    },
+    {
+      "edges_agree": true,
+      "expected_objective": 1,
+      "instance": {
+        "eps": 0,
+        "n": 2,
+        "x": [
+          0,
+          3
+        ],
+        "y": [
+          1,
+          -2
+        ]
+      },
+      "labels": [
+        0,
+        1
+      ],
+      "objective": 1,
+      "ok": true,
+      "vertices": [
+        0,
+        1
+      ]
+    },
+    {
+      "edges_agree": true,
+      "expected_objective": 2,
+      "instance": {
+        "eps": 1,
+        "n": 5,
+        "x": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "y": [
+          0,
+          1,
+          2,
+          0,
+          1
+        ]
+      },
+      "labels": [
+        0,
+        1,
+        1,
+        2,
+        2
+      ],
+      "objective": 2,
+      "ok": true,
+      "vertices": [
+        0,
+        1,
+        4
+      ]
+    },
+    {
+      "edges_agree": true,
+      "expected_objective": 1,
+      "instance": {
+        "eps": 0,
+        "n": 6,
+        "x": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "y": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "labels": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "objective": 1,
+      "ok": true,
+      "vertices": [
+        0,
+        5
+      ]
+    }
+  ],
+  "mismatches": [],
+  "passed": true,
+  "seed": 20261222,
+  "trials": 2000
+}

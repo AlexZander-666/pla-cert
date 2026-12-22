@@ -1,0 +1,9 @@
+✔ [8706/8713] Built PlaCert.Basic (40s)
+✔ [8707/8713] Built PlaCert.Cert (10s)
+✔ [8708/8713] Built PlaCert.Slope (11s)
+✔ [8709/8713] Built PlaCert.Complete (7.2s)
+✔ [8710/8713] Built PlaCert.Examples (12s)
+✔ [8711/8713] Built PlaCert.ExamplesGreedy (12s)
+✔ [8712/8713] Built PlaCert (7.5s)
+Build completed successfully (8713 jobs).
+BUILD_EXIT=0

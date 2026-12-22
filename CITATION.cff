@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Cite this software edition and the matching archived artifact."
+type: software
+title: "PLA-CERT: machine-checked optimality certificates for piecewise-linear approximation"
+authors:
+  - family-names: "Zuo"
+    given-names: "Bowen"
+    affiliation: "East China University of Science and Technology"
+    email: "blackwhitez246@gmail.com"
+version: "1.0.0"
+date-released: "2026-12-22"
+license: "Apache-2.0"
+repository-code: "https://github.com/AlexZander-666/pla-cert"

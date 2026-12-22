@@ -1,0 +1,19 @@
+{
+  "format": "pla-cert-v1",
+  "labels": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "n": 5,
+  "objective": 4,
+  "vertices": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ]
+}

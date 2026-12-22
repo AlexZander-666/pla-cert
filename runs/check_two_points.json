@@ -1,0 +1,21 @@
+{
+  "checks": {
+    "format": true,
+    "instance": true,
+    "labels": true,
+    "n_match": true,
+    "objective": true,
+    "path_feasible": true,
+    "path_shape": true,
+    "potential": true
+  },
+  "errors": [],
+  "feasible_edges_checked": 1,
+  "method": "interval",
+  "n": 2,
+  "objective": 1,
+  "ok": true,
+  "path_segments_checked": 1,
+  "potential_violations": 0,
+  "stage": "validation"
+}
